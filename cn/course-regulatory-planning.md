@@ -18,5 +18,5 @@ description: "杭州塘北单元控制性详细规划：位于杭州西北、紧
 </div>
 
 <div class="project-links">
-    <a href="https://personal-web-tangyuan.oss-cn-hangzhou.aliyuncs.com/Regulatory_detailed_planning.pdf" class="learn-more-btn">下载报告</a>
+    <a href="https://personal-web-tangyuan-lrs.oss-cn-beijing.aliyuncs.com/Regulatory_detailed_planning.pdf" class="learn-more-btn">下载报告</a>
 </div>
